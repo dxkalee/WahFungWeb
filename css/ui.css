@@ -1,1 +1,22 @@
-FULL_CONTENT_PLACEHOLDER_TOO_LONG
+/* Wah Fung — mixed contractor layout (loaded last) */
+
+.wf-band {
+  background: var(--wf-nav);
+  color: #fff;
+  padding: 28px 0;
+}
+
+.wf-band h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.4;
+  max-width: 900px;
+}
+
+@media (max-width: 575px) {
+  .wf-band h2 {
+    font-size: 24px;
+  }
+}
